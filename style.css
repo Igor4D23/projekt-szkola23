@@ -1,0 +1,271 @@
+:root {
+    --kolor-tla: #0d0d12;
+    --kolor-tla-sekcji: #14141c;
+    --kolor-tekstu: #f5f5f5;
+    --kolor-tekstu-przygaszony: #a0a0b0;
+    --kolor-akcent: #ffc107;
+    --kolor-akcent-hover: #ffcd39;
+    --kolor-karty: #1c1c28;
+    --kolor-obramowania: #2a2a38;
+    --kolor-navbar: rgba(13, 13, 18, 0.95);
+}
+
+body.motyw-jasny {
+    --kolor-tla: #fafafa;
+    --kolor-tla-sekcji: #ffffff;
+    --kolor-tekstu: #1a1a1a;
+    --kolor-tekstu-przygaszony: #555;
+    --kolor-akcent: #ff8800;
+    --kolor-akcent-hover: #ff9a1f;
+    --kolor-karty: #ffffff;
+    --kolor-obramowania: #e5e5e5;
+    --kolor-navbar: rgba(255, 255, 255, 0.95);
+}
+
+* {
+    transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease;
+}
+
+body {
+    background-color: var(--kolor-tla);
+    color: var(--kolor-tekstu);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    line-height: 1.6;
+}
+
+section {
+    background-color: var(--kolor-tla);
+}
+
+#ciekawostka {
+    background-color: var(--kolor-tla-sekcji);
+}
+
+#logowanie {
+    background-color: var(--kolor-tla-sekcji);
+}
+
+.text-muted {
+    color: var(--kolor-tekstu-przygaszony) !important;
+}
+
+.navbar {
+    background-color: var(--kolor-navbar) !important;
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--kolor-obramowania);
+}
+
+.navbar-brand {
+    color: var(--kolor-tekstu) !important;
+    font-size: 1.25rem;
+}
+
+.navbar-brand i {
+    color: var(--kolor-akcent);
+}
+
+.navbar-nav .nav-link {
+    color: var(--kolor-tekstu) !important;
+    font-weight: 500;
+    position: relative;
+    padding: 0.5rem 1rem !important;
+}
+
+.navbar-nav .nav-link:hover {
+    color: var(--kolor-akcent) !important;
+}
+
+.navbar-toggler {
+    border-color: var(--kolor-obramowania);
+}
+
+.navbar-toggler-icon {
+    filter: invert(0.8);
+}
+
+body.motyw-jasny .navbar-toggler-icon {
+    filter: invert(0.2);
+}
+
+#przyciskMotywu {
+    color: var(--kolor-tekstu);
+    border-color: var(--kolor-obramowania);
+}
+
+#przyciskMotywu:hover {
+    background-color: var(--kolor-akcent);
+    color: #000;
+    border-color: var(--kolor-akcent);
+}
+
+.hero-section {
+    min-height: 70vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #ffffff;
+    position: relative;
+    overflow: hidden;
+    background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+}
+
+.hero-section::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-image:
+        radial-gradient(circle at 20% 30%, rgba(255, 193, 7, 0.15), transparent 50%),
+        radial-gradient(circle at 80% 70%, rgba(255, 193, 7, 0.1), transparent 50%);
+    pointer-events: none;
+}
+
+.hero-section > .container {
+    position: relative;
+    z-index: 1;
+}
+
+.hero-section h1 {
+    text-shadow: 0 2px 20px rgba(0, 0, 0, 0.5);
+    letter-spacing: -0.02em;
+}
+
+.hero-section .lead {
+    color: rgba(255, 255, 255, 0.85);
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+.karta-uslugi {
+    background-color: var(--kolor-karty);
+    border: 1px solid var(--kolor-obramowania);
+    color: var(--kolor-tekstu);
+    border-radius: 12px;
+    transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+}
+
+.karta-uslugi:hover {
+    transform: translateY(-6px);
+    border-color: var(--kolor-akcent);
+    box-shadow: 0 12px 30px rgba(255, 193, 7, 0.15);
+}
+
+.karta-uslugi .card-title {
+    color: var(--kolor-tekstu);
+}
+
+.karta-uslugi .card-text {
+    color: var(--kolor-tekstu-przygaszony) !important;
+}
+
+.ikona-uslugi {
+    font-size: 2.5rem;
+    color: var(--kolor-akcent);
+    display: inline-block;
+}
+
+.card {
+    background-color: var(--kolor-karty);
+    color: var(--kolor-tekstu);
+    border: 1px solid var(--kolor-obramowania);
+    border-radius: 12px;
+}
+
+.card .card-title,
+.card h4,
+.card h5 {
+    color: var(--kolor-tekstu);
+}
+
+.ciekawostka-card {
+    border-left: 4px solid var(--kolor-akcent) !important;
+}
+
+.form-control,
+.form-select {
+    background-color: var(--kolor-tla);
+    color: var(--kolor-tekstu);
+    border: 1px solid var(--kolor-obramowania);
+}
+
+.form-control:focus,
+.form-select:focus {
+    background-color: var(--kolor-tla);
+    color: var(--kolor-tekstu);
+    border-color: var(--kolor-akcent);
+    box-shadow: 0 0 0 0.2rem rgba(255, 193, 7, 0.25);
+}
+
+.form-control::placeholder {
+    color: var(--kolor-tekstu-przygaszony);
+}
+
+.form-label {
+    color: var(--kolor-tekstu);
+    font-weight: 500;
+}
+
+.btn-warning {
+    background-color: var(--kolor-akcent);
+    border-color: var(--kolor-akcent);
+    color: #000;
+    font-weight: 600;
+}
+
+.btn-warning:hover {
+    background-color: var(--kolor-akcent-hover);
+    border-color: var(--kolor-akcent-hover);
+    color: #000;
+    transform: translateY(-1px);
+}
+
+.btn-outline-light:hover {
+    color: #000;
+}
+
+footer {
+    background-color: var(--kolor-tla-sekcji);
+    color: var(--kolor-tekstu-przygaszony);
+    border-top: 1px solid var(--kolor-obramowania);
+}
+
+footer p {
+    color: var(--kolor-tekstu);
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.karta-uslugi {
+    animation: fadeInUp 0.5s ease backwards;
+}
+
+.karta-uslugi:nth-child(1) { animation-delay: 0.05s; }
+.karta-uslugi:nth-child(2) { animation-delay: 0.10s; }
+.karta-uslugi:nth-child(3) { animation-delay: 0.15s; }
+.karta-uslugi:nth-child(4) { animation-delay: 0.20s; }
+.karta-uslugi:nth-child(5) { animation-delay: 0.25s; }
+.karta-uslugi:nth-child(6) { animation-delay: 0.30s; }
+.karta-uslugi:nth-child(7) { animation-delay: 0.35s; }
+.karta-uslugi:nth-child(8) { animation-delay: 0.40s; }
+
+@media (max-width: 768px) {
+    .hero-section {
+        min-height: 60vh;
+    }
+
+    .hero-section h1 {
+        font-size: 2.5rem;
+    }
+
+    .display-5 {
+        font-size: 2rem;
+    }
+}
